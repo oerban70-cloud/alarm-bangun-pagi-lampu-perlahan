@@ -11,7 +11,7 @@ sedikit dengan PWM lewat MOSFET, dan tombol snooze memberi jeda 5 menit
 kalau kamu masih ingin tidur sebentar.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/dJO4aKpR8Lk
 
 ## Komponen
 
